@@ -3,6 +3,8 @@
 
 At 18:00 Mountain Standard Time, which hour tomorrow deserves extra staffing, and how large could the peak be? This historical study forecasts all 24 hourly averages and extracts the largest value and earliest matching hour. It does not provide live forecasts or prescribe dispatch.
 
+**[Open the interactive dashboard](https://yojakdev.github.io/gridsense/)** · Explore all 365 replay days directly in your browser; no download required.
+
 **Open index.html** locally in a browser after unzipping. No server or connection needed. Switch dates to inspect the hourly curves. For a short walkthrough see Interview.md, then Hinglish.md for implementation detail.
 
 ## Evidence
